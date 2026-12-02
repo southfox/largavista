@@ -16,7 +16,7 @@ Largavista is a camera-first geospatial explorer for iOS and Android. Point the 
 
 Proof of concept, scoped to **San Carlos de Bariloche and Nahuel Huapi** for field testing (Cerro Campanario, Cerro Catedral, the Nahuel Huapi shore). No accounts, subscriptions or AI in the first POC.
 
-- Roadmap and milestones: [docs/ROADMAP.md](docs/ROADMAP.md) · [GitHub milestones](https://github.com/southfox/largavista/milestones) · [Project board](https://github.com/users/southfox/projects)
+- Roadmap and milestones: [docs/ROADMAP.md](docs/ROADMAP.md) · [GitHub milestones](https://github.com/southfox/largavista/milestones) · [Project board](https://github.com/users/southfox/projects/6)
 - Mockups: [docs/mockups/index.html](docs/mockups/index.html) (open locally; iOS and Android chrome)
 
 ## How it works
