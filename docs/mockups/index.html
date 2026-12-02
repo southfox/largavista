@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Largavista mockups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Roboto:wght@400;500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday product mock-up, calm and outdoorsy
+   IDEA a field binocular case: phones laid out like lenses on a dark Patagonian lake
+   PICTURE seven real-size phone screens over one drawn Nahuel Huapi scene, iOS or Android chrome
+   COLOUR deep lake #0f2a30 ground, glacier white, lake turquoise #3fb8c9, lenga red #e4572e accent
+   TYPE Archivo 800 display + Archivo; phones use SF/Inter on iOS, Roboto on Android
+   LAYOUT modest title row with platform switch, phones in a snap scroller, mapping table below; phone: same order stacked */
+:root{color-scheme:dark;--bg:#0f2a30;--ink:#eef4f3;--mute:#a9c1c0;--line:#2c4c52;--lake:#3fb8c9;--lenga:#e4572e;--panel:#143840}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{padding-bottom:12px}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between}
+h1{font-weight:800;font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+.lead{margin:0;color:var(--mute);max-width:60ch}
+.seg{display:inline-flex;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg button{font:600 15px Archivo,sans-serif;color:var(--ink);background:none;border:0;border-radius:999px;min-height:44px;padding:0 22px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible,.nav button:focus-visible{outline:2px solid var(--lake);outline-offset:2px}
+.rail{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px max(5vw,16px) 12px;scrollbar-width:thin}
+.card{flex:none;scroll-snap-align:center;width:300px}
+.card h2{font-size:18px;margin:14px 0 2px;font-weight:600}
+.card p{margin:0;color:var(--mute);font-size:14px;line-height:1.45}
+.ms{display:inline-block;margin-top:8px;font-size:13px;color:var(--bg);background:var(--lake);border-radius:6px;padding:1px 8px}
+.nav{display:flex;gap:8px;justify-content:flex-end;padding:0 max(5vw,16px)}
+.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+/* phone */
+.ph{position:relative;width:300px;height:620px;border-radius:46px;background:#0a0d0e;padding:10px;box-shadow:0 0 0 1px #3a4f53,0 20px 40px -20px #000}
+.scr{position:relative;width:100%;height:100%;border-radius:37px;overflow:hidden;background:#cfe1ea;font:13px/1.35 Inter,-apple-system,system-ui,sans-serif;color:#111}
+.scr>svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.isl{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:14px;background:#000;z-index:5}
+.sb{position:absolute;top:0;left:0;right:0;height:42px;display:flex;justify-content:space-between;align-items:center;padding:0 26px;font-weight:600;font-size:13px;color:#fff;z-index:4;text-shadow:0 1px 2px #0006}
+.home{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:108px;height:5px;border-radius:3px;background:#fff;z-index:6;opacity:.9}
+.dark .home{background:#111}
+.cmp{position:absolute;top:46px;left:12px;right:12px;height:38px;border-radius:12px;background:#0d1c20b0;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:12px;backdrop-filter:blur(6px);z-index:3}
+.cmp b{font-size:15px}
+.ticks{flex:1;margin:0 10px;height:14px;background:repeating-linear-gradient(90deg,#fff8 0 1px,transparent 1px 12px);border-bottom:1px solid #fff6;position:relative}
+.ticks::after{content:"";position:absolute;left:50%;top:-4px;width:2px;height:20px;background:var(--lenga)}
+.acc{color:#9fe3a6}
+.pin{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;z-index:2}
+.tag{background:#fffffff0;border-radius:10px;padding:4px 8px;white-space:nowrap;box-shadow:0 2px 6px #0003;text-align:center}
+.tag b{display:block;font-size:12.5px}
+.tag span{font-size:11px;color:#45595c}
+.stem{width:1.5px;height:20px;background:#fff}
+.dot{width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid var(--lenga)}
+.pin.sel .tag{background:var(--lenga);color:#fff}
+.pin.sel .tag span{color:#ffe3da}
+.pin.stale .tag{background:#e7ecec;opacity:.85;border:1px dashed #7b8b8d}
+.zoom{position:absolute;left:50%;transform:translateX(-50%);bottom:94px;display:flex;gap:6px;background:#0d1c20a0;border-radius:999px;padding:4px;z-index:3}
+.zoom i{font-style:normal;color:#fff;font-size:11.5px;font-weight:600;width:32px;height:32px;border-radius:50%;display:grid;place-items:center}
+.zoom i.on{background:#fff;color:#111}
+.modes{position:absolute;left:12px;right:12px;bottom:26px;height:56px;border-radius:20px;background:#0d1c20d0;display:flex;justify-content:space-around;align-items:center;color:#c9d6d6;font-size:10.5px;z-index:3;backdrop-filter:blur(6px)}
+.modes span{display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 6px;border-radius:12px}
+.modes span::before{content:"";width:16px;height:16px;border:2px solid currentColor;border-radius:50%}
+.modes span.on{color:#fff}
+.modes span.on::before{background:var(--lenga);border-color:var(--lenga)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:26px 26px 0 0;padding:10px 18px 30px;z-index:4;box-shadow:0 -8px 24px #0004}
+.sheet::before{content:"";display:block;width:36px;height:5px;border-radius:3px;background:#c8d0d1;margin:0 auto 10px}
+.sheet h3{margin:0;font-size:20px;letter-spacing:-.01em}
+.sub{color:#53676a;font-size:12px;margin:2px 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.grid div{background:#f1f5f5;border-radius:12px;padding:7px 10px}
+.grid small{display:block;color:#5a6d70;font-size:11px}
+.grid b{font-size:15px;white-space:nowrap}
+.warn{background:#fff3e0;border-radius:10px;padding:7px 10px;font-size:11.5px;color:#6b3a00;margin-bottom:10px}
+.btns{display:flex;gap:8px}
+.btn{flex:1;min-height:40px;border-radius:12px;display:grid;place-items:center;font-weight:600;font-size:13px;background:#e9eff0;color:#123}
+.btn.p{background:var(--lenga);color:#fff}
+.src{font-size:11px;color:#6d7f82;margin-top:8px}
+.hours{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;text-align:center;font-size:10.5px;margin-bottom:8px}
+.hours div{border-radius:6px;padding:4px 0}
+.hours em{display:block;font-style:normal;font-size:14px;line-height:1}
+.hours b{display:block;font-size:12px}
+.mapc{position:absolute;inset:0;background:#e9e5d8}
+.chip{position:absolute;top:50px;left:12px;background:#fff;border-radius:10px;padding:6px 10px;font-size:12px;box-shadow:0 2px 6px #0002;z-index:3}
+input[type=range]{width:100%;accent-color:var(--lenga)}
+/* Android chrome */
+.android .scr{font-family:Roboto,system-ui,sans-serif}
+.android .ph{border-radius:34px}
+.android .scr{border-radius:26px}
+.android .isl{width:14px;height:14px;border-radius:50%;top:12px}
+.android .sb{padding:0 22px;font-weight:500}
+.android .home{width:96px;height:4px;bottom:8px}
+.android .modes{left:0;right:0;bottom:0;height:80px;border-radius:0;background:#0d1c20f0;padding-bottom:16px}
+.android .modes span::before{width:56px;height:30px;border:0;border-radius:15px;background:none;-webkit-mask:none}
+.android .modes span{position:relative}
+.android .modes span::after{content:"";position:absolute;top:11px;width:16px;height:12px;border:2px solid currentColor;border-radius:3px}
+.android .modes span.on::before{background:#4a3a35}
+.android .modes span.on::after{border-color:#ffb59f}
+.android .zoom{bottom:96px}
+.android .sheet{border-radius:28px 28px 0 0;background:#fbfdfc}
+.android .btn{border-radius:999px}
+.android .grid div{border-radius:16px;background:#e6efee}
+.android .cmp{border-radius:16px}
+/* table */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+td:first-child{font-weight:600;white-space:nowrap}
+h2.sec{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left;font-weight:400}}
+@media(prefers-reduced-motion:no-preference){.rail{scroll-behavior:smooth}.pin.sel .dot{animation:pulse 1.8s ease-out infinite}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #e4572e99}100%{box-shadow:0 0 0 12px #e4572e00}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap top">
+  <div>
+    <h1>Largavista mockups</h1>
+    <p class="lead">Seven screens for the Bariloche proof of concept, from pointing at Cerro Tronador to meeting a friend on the shore. Switch the chrome to see the Android build.</p>
+  </div>
+  <div class="seg" role="group" aria-label="Platform">
+    <button id="p-ios" aria-pressed="true">iOS</button>
+    <button id="p-and" aria-pressed="false">Android</button>
+  </div>
+</div></header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb4d3"/><stop offset="1" stop-color="#e9eef0"/></linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa7bd"/><stop offset="1" stop-color="#174e63"/></linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3d2dc"/><stop offset="1" stop-color="#a7bccb"/></linearGradient>
+    <symbol id="scene" viewBox="0 0 300 620" preserveAspectRatio="xMidYMax slice">
+      <rect width="300" height="620" fill="url(#sky)"/>
+      <path d="M0 300 L30 282 L62 292 L96 266 L130 286 L168 258 L196 236 L215 212 L234 230 L262 252 L300 244 L300 345 L0 345Z" fill="url(#far)"/>
+      <path d="M196 236 L215 212 L234 230 L226 236 L216 226 L207 240Z" fill="#fff"/>
+      <path d="M215 212 L234 230 L262 252 L240 256 L222 236Z" fill="#94aabb" opacity=".6"/>
+      <path d="M0 336 L38 304 L70 264 L102 302 L140 322 L182 310 L232 326 L300 306 L300 404 L0 404Z" fill="#6c8494"/>
+      <path d="M70 264 L102 302 L140 322 L110 330 L84 300Z" fill="#566d7c"/>
+      <path d="M62 274 L70 264 L78 276 L70 272Z" fill="#eef3f6"/>
+      <path d="M0 384 Q60 370 120 382 T240 378 T300 380 L300 408 L0 408Z" fill="#2f4a3c"/>
+      <rect y="402" width="300" height="160" fill="url(#lake)"/>
+      <g stroke="#bfe7ef" stroke-width="1.2" opacity=".35"><path d="M20 440h40M120 462h60M200 450h50M40 500h70M180 520h80M90 486h30"/></g>
+      <path d="M96 432 Q120 414 150 418 Q190 414 212 430 Q180 440 140 438 Q112 440 96 432Z" fill="#284a37"/>
+      <path d="M96 432 Q140 444 212 430 Q180 446 140 446 Q110 444 96 432Z" fill="#1d3529"/>
+      <path d="M0 548 Q70 530 150 552 T300 540 L300 620 L0 620Z" fill="#1b2a24"/>
+      <g fill="#b8432a"><circle cx="22" cy="540" r="18"/><circle cx="44" cy="552" r="14"/><circle cx="276" cy="534" r="20"/><circle cx="254" cy="550" r="12"/></g>
+      <g fill="#8f2f1d"><circle cx="30" cy="548" r="10"/><circle cx="282" cy="544" r="11"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="nav"><button id="prev" aria-label="Previous screen">‹</button><button id="next" aria-label="Next screen">›</button></div>
+<div class="rail" id="rail" tabindex="0" aria-label="Mockup screens"></div>
+<p class="note band" style="padding-block:0">All places, distances, routes, people and forecasts on these screens are illustrative sample data, not live output.</p>
+
+<section class="band"><div class="wrap">
+  <h2 class="sec">Each screen maps to a milestone and to native APIs on both platforms</h2>
+  <p class="lead" style="margin-bottom:12px">The geo engine is shared logic; sensors and camera stay native. Windguru forecasts come from Ventus on both sides.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Screen</th><th>Milestone</th><th>iOS</th><th>Android</th></tr></thead>
+    <tbody id="map"></tbody>
+  </table></div>
+</div></section>
+
+<script>
+{
+const ph=(inner,o={})=>`<div class="ph"><div class="scr${o.dark?' dark':''}">${o.map?'':`<svg class="bg"${o.up?` style="transform:translateY(-${o.up}%)"`:''}><use href="#scene"/></svg>`}${inner}<div class="isl"></div><div class="sb"${o.ink?' style="color:#111;text-shadow:none"':''}><span>16:42</span><span>82%</span></div><div class="home"></div></div></div>`;
+const cmp=(h,a)=>`<div class="cmp"><b>${h}</b><div class="ticks"></div><span class="acc">${a}</span></div>`;
+const pin=(x,y,n,s,c='')=>`<div class="pin ${c}" style="left:${x}%;top:${y}%"><div class="tag"><b>${n}</b><span>${s}</span></div><div class="stem"></div><div class="dot"></div></div>`;
+const modes=on=>`<div class="modes">${['Discover','Reach','Wind','Meet','Map'].map(m=>`<span class="${m===on?'on':''}">${m}</span>`).join('')}</div>`;
+const zoom=z=>`<div class="zoom">${['0.5','1×','2×','5×'].map(v=>`<i class="${v===z?'on':''}">${v}</i>`).join('')}</div>`;
+const wind=[[14,'15'],[16,'16'],[18,'17'],[22,'18'],[27,'19'],[24,'20'],[19,'21'],[12,'22']];
+const wc=k=>k<12?'#bfe8f5':k<16?'#9fe0a8':k<20?'#f4e46a':k<25?'#f6a54a':'#ef5d4a';
+const screens=[
+ {t:'Discover',d:'Point at the horizon; labels follow peaks, islands and lakes as the phone moves.',m:'M1–M2',
+  h:ph(cmp('W 284°','±4°')+pin(71.7,33,'Cerro Tronador','3,478 m · 52 km')+pin(23.3,41.5,'Cerro López','2,076 m · 9 km')+pin(51,68.5,'Isla Victoria','Island · 6 km')+pin(80,47,'Brazo Tristeza','Lake arm · 14 km')+zoom('1×')+modes('Discover'))},
+ {t:'Object details',d:'Tap a label for elevation, distance, bearing, visibility and border context.',m:'M3',
+  h:ph(cmp('W 284°','±4°')+pin(71.7,33,'Cerro Tronador','3,478 m · 52 km','sel')+`<div class="sheet"><h3>Cerro Tronador</h3><div class="sub">Extinct stratovolcano on the Argentina–Chile border</div><div class="grid"><div><small>Elevation</small><b>3,478 m</b></div><div><small>Distance</small><b>52.3 km</b></div><div><small>Bearing</small><b>284° W</b></div><div><small>Line of sight</small><b>Visible</b></div></div><div class="warn">Near an international boundary: shown with ±40 m position uncertainty, not as one country.</div><div class="btns"><span class="btn p">Can I get there?</span><span class="btn">Wind</span></div><div class="src">OpenStreetMap · Wikidata</div></div>`,{ink:false})},
+ {t:'Reach',d:'Is there a mapped route? Distance, climb, time and difficulty, drawn into the view.',m:'M4',
+  h:ph(cmp('NW 302°','±5°')+`<svg class="bg" viewBox="0 0 300 620" preserveAspectRatio="xMidYMax slice" style="z-index:1"><path d="M150 600 C140 540 120 500 100 450 S80 330 76 290" fill="none" stroke="#e4572e" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round"/></svg>`+pin(25.3,46,'Refugio López','1,620 m · trail 5.8 km','sel')+`<div class="sheet" style="padding-bottom:30px"><h3>Refugio López</h3><div class="sub">Mapped trail from Colonia Suiza</div><div class="grid"><div><small>Route</small><b>5.8 km</b></div><div><small>Climb</small><b>+850 m</b></div><div><small>Estimated time</small><b>3 h 10 m</b></div><div><small>Difficulty</small><b>Moderate</b></div></div><div class="warn">The dashed line is a mapped trail, not a guarantee it is open or safe. Check conditions before leaving.</div><div class="src">OpenStreetMap · OpenRouteService</div></div>`)},
+ {t:'Wind at the destination',d:'Windguru forecast for the selected place, fetched through Ventus.',m:'M4',
+  h:ph(cmp('N 352°','±4°')+pin(51,42,'Isla Victoria','Island · 6 km','sel')+`<div class="sheet"><h3>Isla Victoria</h3><div class="sub">Windguru · GFS 13 km · via VentusCore</div><div class="grid"><div><small>Wind now</small><b>18 kn W</b></div><div><small>Gusts</small><b>27 kn</b></div><div><small>Air</small><b>9 °C</b></div><div><small>Waves</small><b>0.6 m</b></div></div><div class="hours">${wind.map(([k,h])=>`<div style="background:${wc(k)}">${h}<em style="display:inline-block;transform:rotate(${80+k*2}deg)">↑</em><b>${k}</b></div>`).join('')}</div><div class="src">Forecast for the destination, not your position. Knots, local time.</div></div>`,{up:27})},
+ {t:'Meet',d:'Friends who chose to share appear in the view, with how fresh their position is.',m:'M6',
+  h:ph(cmp('NE 41°','±6°')+pin(34,40,'Lucía','1.4 km · 2 min ago','sel')+pin(74,33,'Tomás','3.2 km · 47 min ago','stale')+`<div class="sheet"><h3>Meet Lucía</h3><div class="sub">Sharing with you until 18:00</div><div class="grid"><div><small>Direction</small><b>NE 38°</b></div><div><small>Straight line</small><b>1.4 km</b></div><div><small>Walking</small><b>~22 min</b></div><div><small>Updated</small><b>2 min ago</b></div></div><div class="warn">Tomás's position is 47 minutes old and shown faded.</div><div class="btns"><span class="btn p">Share my position</span><span class="btn">Stop</span></div></div>`,{up:27})},
+ {t:'Map',d:'The map is the companion view: your field of view, objects and borders.',m:'M5',
+  h:ph(`<div class="mapc"><svg viewBox="0 0 300 620" width="100%" height="100%" preserveAspectRatio="xMidYMid slice"><path d="M0 250 Q60 230 110 260 T200 250 T300 230 L300 470 Q220 500 150 470 T0 480Z" fill="#9fd3df"/><path d="M110 330 Q140 310 180 320 Q200 340 160 350 Q120 352 110 330Z" fill="#cbe0b8" stroke="#8fae7c"/><path d="M48 0 L60 120 L40 260 L70 420 L50 620" fill="none" stroke="#c2412b" stroke-width="2" stroke-dasharray="6 5"/><path d="M48 0 L60 120 L40 260 L70 420 L50 620" fill="none" stroke="#c2412b" stroke-width="14" opacity=".12"/><path d="M180 520 L40 160 L250 160Z" fill="#e4572e" opacity=".16"/><g fill="#5b4a3a"><path d="M60 140 l8 -14 l8 14Z"/><path d="M110 210 l8 -14 l8 14Z"/><path d="M230 120 l8 -14 l8 14Z"/></g><circle cx="180" cy="520" r="9" fill="#1e88e5" stroke="#fff" stroke-width="3"/><g font-size="12" font-family="Inter,sans-serif" fill="#2a2a2a" style="paint-order:stroke;stroke:#e9e5d8;stroke-width:4px"><text x="76" y="138">Tronador</text><text x="128" y="208">López</text><text x="122" y="372">Isla Victoria</text><text x="64" y="590">AR · CL</text><text x="196" y="526">You</text></g></svg></div><div class="chip">Field of view 63° · 1× zoom</div>`+modes('Map'),{map:true,ink:true,dark:true})},
+ {t:'Calibrate heading',d:'Slide the generated skyline onto the real one to correct compass error.',m:'M5',
+  h:ph(cmp('W 281°','±9°')+`<svg class="bg" viewBox="0 0 300 620" preserveAspectRatio="xMidYMax slice" style="z-index:1"><path d="M0 312 L38 296 L74 258 L104 298 L142 316 L184 304 L234 320 L300 300" fill="none" stroke="#ffb02e" stroke-width="3"/></svg><div class="sheet"><h3>Align the skyline</h3><div class="sub">Compass accuracy is low near metal and in cold weather</div><label for="off" style="font-size:12px;color:#53676a">Heading offset −3°</label><input id="off" type="range" min="-10" max="10" value="-3"><div class="warn" style="margin-top:8px">At 10 km, a 3° error moves a label about 524 m sideways.</div><div class="btns"><span class="btn">Reset</span><span class="btn p">Done</span></div></div>`)}
+];
+const apis=[
+ ['Discover','M1 Sensors · M2 Projection','CoreLocation, CoreMotion, AVFoundation','FusedLocationProvider, SensorManager rotation vector, CameraX'],
+ ['Object details','M3 Selection & info','SwiftUI sheet, OSM + Wikidata','Compose bottom sheet, OSM + Wikidata'],
+ ['Reach','M4 Routes & Windguru','OpenRouteService client, Canvas overlay','OpenRouteService client, Compose Canvas'],
+ ['Wind at the destination','M4 Routes & Windguru','VentusCore (SwiftPM)','Ventus core module (Gradle)'],
+ ['Meet','M6 Meet mode','Firebase, CoreLocation background','Firebase, foreground location service'],
+ ['Map','M5 Terrain & offline','MapLibre Native iOS','MapLibre Native Android'],
+ ['Calibrate heading','M5 Terrain & offline','Metal/simd DEM sampling','DEM sampling in Kotlin']
+];
+const rail=document.getElementById('rail');
+rail.innerHTML=screens.map(s=>`<article class="card">${s.h}<h2>${s.t}</h2><p>${s.d}</p><span class="ms">${s.m}</span></article>`).join('');
+document.getElementById('map').innerHTML=apis.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+document.querySelectorAll('#map td').forEach((c,i)=>c.dataset.l=['Screen','Milestone','iOS','Android'][i%4]);
+const set=a=>{document.body.classList.toggle('android',a);document.getElementById('p-ios').setAttribute('aria-pressed',!a);document.getElementById('p-and').setAttribute('aria-pressed',a)};
+document.getElementById('p-ios').addEventListener('click',()=>set(false));
+document.getElementById('p-and').addEventListener('click',()=>set(true));
+const step=d=>rail.scrollBy({left:d*328});
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+}
+</script>
+</body>
+</html>
