@@ -1,0 +1,20 @@
+.DS_Store
+# Xcode / SwiftPM
+xcuserdata
+DerivedData
+Build
+/.build
+/.swiftpm
+*.xccheckout
+# Android / Gradle
+.gradle
+local.properties
+**/build/
+*.iml
+.idea
+captures
+.externalNativeBuild
+.cxx
+# Secrets
+GoogleService-Info.plist
+google-services.json
