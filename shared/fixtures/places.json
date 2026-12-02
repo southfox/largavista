@@ -1,0 +1,27 @@
+{
+  "source": "OpenStreetMap (ODbL) via Overpass, 2026-12-02; missing elevations from Copernicus GLO-90 via Open-Meteo (marked dem)",
+  "observers": [
+    {"id": "campanario", "name": "Cerro Campanario summit", "lat": -41.0757505, "lon": -71.4764209, "ele": 1049, "eye": 1.6},
+    {"id": "panuelo", "name": "Puerto Pañuelo shore", "lat": -41.0548718, "lon": -71.5307223, "ele": 768, "eleSource": "dem", "eye": 1.6},
+    {"id": "catedral", "name": "Villa Catedral base", "lat": -41.1652469, "lon": -71.4394927, "ele": 1077, "eleSource": "dem", "eye": 1.6}
+  ],
+  "targets": [
+    {"id": "osm:node/3360233655", "name": "Cerro Tronador", "kind": "volcano", "lat": -41.1608905, "lon": -71.8881634, "ele": 3478},
+    {"id": "osm:node/1766014577", "name": "Cerro López", "kind": "peak", "lat": -41.1019493, "lon": -71.5722387, "ele": 2076},
+    {"id": "osm:node/311840802", "name": "Cerro Otto", "kind": "peak", "lat": -41.1446179, "lon": -71.3759542, "ele": 1405},
+    {"id": "osm:node/2903626002", "name": "Cerro Capilla", "kind": "peak", "lat": -41.0597327, "lon": -71.6353041, "ele": 2106, "eleSource": "dem"},
+    {"id": "osm:node/339893813", "name": "Cerro Catedral Norte", "kind": "peak", "lat": -41.1795674, "lon": -71.4908203, "ele": 2092},
+    {"id": "osm:node/4395509086", "name": "Cerro Catedral Sur", "kind": "peak", "lat": -41.2172766, "lon": -71.4954286, "ele": 2388},
+    {"id": "osm:node/3354937714", "name": "Cerro Goye", "kind": "peak", "lat": -41.1181787, "lon": -71.5039288, "ele": 1675},
+    {"id": "osm:relation/6786256", "name": "Isla Victoria", "kind": "island", "lat": -40.9465339, "lon": -71.5404466, "ele": 854, "eleSource": "dem"},
+    {"id": "osm:way/28191220", "name": "Isla Huemul", "kind": "island", "lat": -41.103644, "lon": -71.3959596, "ele": 880, "eleSource": "dem"},
+    {"id": "osm:node/1167278414", "name": "Refugio Emilio Frey", "kind": "alpine_hut", "lat": -41.1982502, "lon": -71.4862753, "ele": 1770, "eleSource": "dem"},
+    {"id": "osm:node/3929101704", "name": "Refugio López", "kind": "alpine_hut", "lat": -41.1022919, "lon": -71.559684, "ele": 1605, "eleSource": "dem"}
+  ],
+  "cameras": [
+    {"id": "campanario-west", "observer": "campanario", "yaw": 260, "pitch": 3, "roll": 0, "width": 1170, "height": 2532, "hfov": 54},
+    {"id": "campanario-west-rolled", "observer": "campanario", "yaw": 260, "pitch": 3, "roll": 8, "width": 1170, "height": 2532, "hfov": 54},
+    {"id": "panuelo-north-landscape", "observer": "panuelo", "yaw": 10, "pitch": 0, "roll": 0, "width": 2532, "height": 1170, "hfov": 66},
+    {"id": "catedral-south-up", "observer": "catedral", "yaw": 230, "pitch": 15, "roll": -4, "width": 1080, "height": 2400, "hfov": 56}
+  ]
+}
