@@ -12,6 +12,8 @@ Proof of concept for iOS and Android, scoped to Bariloche. Efforts for M1–M6 a
 | M5 Terrain and offline | 5–10 days | Line-of-sight with a terrain model, offline region packs, the companion map and heading calibration. |
 | M6 Meet mode | 3–5 days | Friends who voluntarily share their position appear in the camera view. |
 | M7 Field validation (Bariloche) | ongoing | On-site tests that decide whether the POC works outdoors. |
+| M8 Web funnel and App Clip | 3–5 days | The web is only a door into the native apps: a landing page, an iOS App Clip with a taste of the camera view, and a straight path to the App Store and Google Play. |
+| M9 Wearables (reduced mode) | spikes, 2–4 days each | Reduced Largavista for devices that don't yet let apps draw in front of the eyes: answer by voice or on a small screen. |
 
 ## M0 Foundation
 
@@ -89,6 +91,25 @@ On-site tests that decide whether the POC works outdoors.
 - **Field test: Nahuel Huapi shore** (field-test): Identify destinations from the shore and explore wind conditions.
 - **Accuracy report** (field-test, geo-engine): Summarise measured errors per platform and device and decide on next steps.
 
+## M8 Web funnel and App Clip
+
+The web is only a door into the native apps: a landing page, an iOS App Clip with a taste of the camera view, and a straight path to the App Store and Google Play.
+
+- **Landing page that routes to the native apps** (web): A small site whose only job is to send people to the right store, with a short demo of what Largavista does.
+- **iOS App Clip: identify what you're looking at** (iOS, app-clip): A lightweight App Clip that opens the camera, labels the main peaks and islands around one viewpoint, and invites the user to install the full app.
+- **App Clip Codes and QR signs at Bariloche viewpoints** (app-clip, field-test): Invocation URLs per viewpoint (Cerro Campanario, Cerro Catedral, Puerto Pañuelo) printed as App Clip Codes / QR codes.
+- **Android path without Instant Apps** (android, web): Google Play Instant was shut down in December 2025, so Android has no App Clip equivalent. Decide the Android funnel.
+
+## M9 Wearables (reduced mode)
+
+Reduced Largavista for devices that don't yet let apps draw in front of the eyes: answer by voice or on a small screen.
+
+- **Direction query API for reduced modes** (geo-engine): Given position and a heading, return the few objects in a narrow cone, ranked and phrased for voice or a watch screen. Shared by every wearable mode.
+- **AirPods head-tracked audio mode (iOS)** (iOS, wearables): Turn your head and hear what you're facing. Head attitude from AirPods, absolute north from the phone's compass.
+- **Apple Watch point-to-identify** (watchOS, wearables): Raise the wrist toward a peak; the watch shows what lies that way. Digital Crown steps through objects in the cone.
+- **Meta glasses spike (Wearables Device Access Toolkit)** (iOS, android, wearables): The toolkit (public preview) streams the glasses' camera to the phone app; it does not let apps draw on the Ray-Ban Display HUD. Answer through the glasses' audio.
+- **Android XR glasses spike (Jetpack Projected)** (android, wearables): Android XR SDK has augmented-experience APIs for audio and display glasses, projected from the phone app. Prototype a minimal label/voice experience.
+
 ## Out of scope for the POC
 
-Accounts, subscriptions, AI, continuous live tracking, Air mode, web. Geography mode beyond border uncertainty, and Water mode beyond wind at the destination, come after field validation.
+Accounts, subscriptions, AI, continuous live tracking, Air mode, and AR in the browser (the web only routes people to the native apps, M8). Full AR on glasses waits until a platform lets apps draw in front of the eyes; until then M9 covers voice and watch modes. Vision Pro is out while its main-camera access is enterprise-only. Geography mode beyond border uncertainty, and Water mode beyond wind at the destination, come after field validation.
