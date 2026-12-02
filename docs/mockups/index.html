@@ -38,7 +38,7 @@ h1{font-weight:800;font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacin
 /* phone */
 .ph{position:relative;width:300px;height:620px;border-radius:46px;background:#0a0d0e;padding:10px;box-shadow:0 0 0 1px #3a4f53,0 20px 40px -20px #000}
 .scr{position:relative;width:100%;height:100%;border-radius:37px;overflow:hidden;background:#cfe1ea;font:13px/1.35 Inter,-apple-system,system-ui,sans-serif;color:#111}
-.scr>svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.scr svg.bg{position:absolute;inset:0;width:100%;height:100%}
 .isl{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:14px;background:#000;z-index:5}
 .sb{position:absolute;top:0;left:0;right:0;height:42px;display:flex;justify-content:space-between;align-items:center;padding:0 26px;font-weight:600;font-size:13px;color:#fff;z-index:4;text-shadow:0 1px 2px #0006}
 .home{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:108px;height:5px;border-radius:3px;background:#fff;z-index:6;opacity:.9}
@@ -111,6 +111,34 @@ th{color:var(--mute);font-weight:600}
 td:first-child{font-weight:600;white-space:nowrap}
 h2.sec{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left;font-weight:400}}
+.duo{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;padding:8px 2px 16px}
+@media(max-width:700px){.duo{flex-wrap:nowrap;overflow-x:auto}}
+.duo figure{margin:0;flex:none}
+.duo figcaption{margin-top:12px;max-width:300px}
+.duo figcaption b{display:block;font-size:17px}
+.duo figcaption span{color:var(--mute);font-size:14px;line-height:1.45}
+.fold{position:relative;background:#0a0d0e;border-radius:34px;padding:10px;box-shadow:0 0 0 1px #3a4f53,0 20px 40px -20px #000}
+.fold .scr{border-radius:25px}
+.open{width:600px;height:520px}
+.open .scr{display:grid;grid-template-columns:1fr 1fr}
+.pane{position:relative;overflow:hidden}
+.crease{position:absolute;top:10px;bottom:10px;left:50%;width:6px;margin-left:-3px;background:linear-gradient(90deg,#0000,#0002 45%,#fff3 55%,#0000);z-index:7;pointer-events:none}
+.pane .cmp{left:10px;right:10px}
+.mapp{background:#e9e5d8}
+.mapp svg{position:absolute;left:0;top:0;width:100%;height:62%}
+.dcard{position:absolute;left:10px;right:10px;bottom:12px;background:#fff;border-radius:18px;padding:12px 14px;box-shadow:0 4px 14px #0002}
+.dcard h3{margin:0;font-size:17px}
+.tent{width:600px;perspective:1100px}
+.lid{height:290px;border-radius:34px 34px 10px 10px;padding:10px 10px 4px}
+.lid .scr{border-radius:25px 25px 6px 6px;background:linear-gradient(#7fb4d3,#e9eef0 70%)}
+.lid svg{position:absolute;inset:0;width:100%;height:100%}
+.base{height:270px;margin-top:-2px;border-radius:10px 10px 34px 34px;padding:4px 10px 10px;transform:rotateX(48deg);transform-origin:top center}
+.base .scr{border-radius:6px 6px 25px 25px;background:#0d1c20;color:#e9f1f0;display:grid;grid-template-columns:170px 1fr;gap:14px;padding:16px}
+.dial{width:150px;height:150px}
+.vis{list-style:none;margin:0;padding:0;font-size:13px}
+.vis li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #ffffff1f}
+.vis li span{color:#9fb6b5;white-space:nowrap}
+.vis li.on{color:#ffb59f}
 @media(prefers-reduced-motion:no-preference){.rail{scroll-behavior:smooth}.pin.sel .dot{animation:pulse 1.8s ease-out infinite}}
 @keyframes pulse{0%{box-shadow:0 0 0 0 #e4572e99}100%{box-shadow:0 0 0 12px #e4572e00}}
 </style>
@@ -119,7 +147,7 @@ h2.sec{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
 <header class="band"><div class="wrap top">
   <div>
     <h1>Largavista mockups</h1>
-    <p class="lead">Seven screens for the Bariloche proof of concept, from pointing at Cerro Tronador to meeting a friend on the shore. Switch the chrome to see the Android build.</p>
+    <p class="lead">Seven screens, plus iPhone Duo, for the Bariloche proof of concept, from pointing at Cerro Tronador to meeting a friend on the shore. Switch the chrome to see the Android build.</p>
   </div>
   <div class="seg" role="group" aria-label="Platform">
     <button id="p-ios" aria-pressed="true">iOS</button>
@@ -154,7 +182,13 @@ h2.sec{font-size:24px;margin:0 0 4px;letter-spacing:-.01em}
 
 <div class="nav"><button id="prev" aria-label="Previous screen">‹</button><button id="next" aria-label="Next screen">›</button></div>
 <div class="rail" id="rail" tabindex="0" aria-label="Mockup screens"></div>
-<p class="note band" style="padding-block:0">All places, distances, routes, people and forecasts on these screens are illustrative sample data, not live output.</p>
+<p class="note band" style="padding-block:0">Peak and refuge positions, bearings and distances are computed from OpenStreetMap for Cerro Campanario; routes, people, forecasts and the landscape drawing are illustrative sample data.</p>
+
+<section class="band" style="padding-bottom:0"><div class="wrap">
+  <h2 class="sec">On iPhone Duo, the fold becomes part of the binoculars</h2>
+  <p class="lead" style="margin-bottom:16px">Three ways of holding the 5.4″/7.6″ foldable. Bearings, distances and elevations here are computed by the real engine for an observer on Cerro Campanario looking west (260°); the landscape drawing is illustrative.</p>
+  <div class="duo" id="duo"></div>
+</div></section>
 
 <section class="band"><div class="wrap">
   <h2 class="sec">Each screen maps to a milestone and to native APIs on both platforms</h2>
@@ -176,11 +210,11 @@ const wind=[[14,'15'],[16,'16'],[18,'17'],[22,'18'],[27,'19'],[24,'20'],[19,'21'
 const wc=k=>k<12?'#bfe8f5':k<16?'#9fe0a8':k<20?'#f4e46a':k<25?'#f6a54a':'#ef5d4a';
 const screens=[
  {t:'Discover',d:'Point at the horizon; labels follow peaks, islands and lakes as the phone moves.',m:'M1–M2',
-  h:ph(cmp('W 284°','±4°')+pin(71.7,33,'Cerro Tronador','3,478 m · 52 km')+pin(23.3,41.5,'Cerro López','2,076 m · 9 km')+pin(51,68.5,'Isla Victoria','Island · 6 km')+pin(80,47,'Brazo Tristeza','Lake arm · 14 km')+zoom('1×')+modes('Discover'))},
+  h:ph(cmp('W 255°','±4°')+pin(71.7,33,'Cerro Tronador','3,478 m · 35.9 km')+pin(23.3,41.5,'Cerro López','2,076 m · 8.6 km')+pin(51,68.5,'Isla Victoria','Island · 6 km')+pin(80,47,'Brazo Tristeza','Lake arm · 14 km')+zoom('1×')+modes('Discover'))},
  {t:'Object details',d:'Tap a label for elevation, distance, bearing, visibility and border context.',m:'M3',
-  h:ph(cmp('W 284°','±4°')+pin(71.7,33,'Cerro Tronador','3,478 m · 52 km','sel')+`<div class="sheet"><h3>Cerro Tronador</h3><div class="sub">Extinct stratovolcano on the Argentina–Chile border</div><div class="grid"><div><small>Elevation</small><b>3,478 m</b></div><div><small>Distance</small><b>52.3 km</b></div><div><small>Bearing</small><b>284° W</b></div><div><small>Line of sight</small><b>Visible</b></div></div><div class="warn">Near an international boundary: shown with ±40 m position uncertainty, not as one country.</div><div class="btns"><span class="btn p">Can I get there?</span><span class="btn">Wind</span></div><div class="src">OpenStreetMap · Wikidata</div></div>`,{ink:false})},
+  h:ph(cmp('W 255°','±4°')+pin(71.7,33,'Cerro Tronador','3,478 m · 35.9 km','sel')+`<div class="sheet"><h3>Cerro Tronador</h3><div class="sub">Extinct stratovolcano on the Argentina–Chile border</div><div class="grid"><div><small>Elevation</small><b>3,478 m</b></div><div><small>Distance</small><b>35.9 km</b></div><div><small>Bearing</small><b>254.6° WSW</b></div><div><small>Line of sight</small><b>Visible</b></div></div><div class="warn">Near an international boundary: shown with ±40 m position uncertainty, not as one country.</div><div class="btns"><span class="btn p">Can I get there?</span><span class="btn">Wind</span></div><div class="src">OpenStreetMap · Wikidata</div></div>`,{ink:false})},
  {t:'Reach',d:'Is there a mapped route? Distance, climb, time and difficulty, drawn into the view.',m:'M4',
-  h:ph(cmp('NW 302°','±5°')+`<svg class="bg" viewBox="0 0 300 620" preserveAspectRatio="xMidYMax slice" style="z-index:1"><path d="M150 600 C140 540 120 500 100 450 S80 330 76 290" fill="none" stroke="#e4572e" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round"/></svg>`+pin(25.3,46,'Refugio López','1,620 m · trail 5.8 km','sel')+`<div class="sheet" style="padding-bottom:30px"><h3>Refugio López</h3><div class="sub">Mapped trail from Colonia Suiza</div><div class="grid"><div><small>Route</small><b>5.8 km</b></div><div><small>Climb</small><b>+850 m</b></div><div><small>Estimated time</small><b>3 h 10 m</b></div><div><small>Difficulty</small><b>Moderate</b></div></div><div class="warn">The dashed line is a mapped trail, not a guarantee it is open or safe. Check conditions before leaving.</div><div class="src">OpenStreetMap · OpenRouteService</div></div>`)},
+  h:ph(cmp('NW 302°','±5°')+`<svg class="bg" viewBox="0 0 300 620" preserveAspectRatio="xMidYMax slice" style="z-index:1"><path d="M150 600 C140 540 120 500 100 450 S80 330 76 290" fill="none" stroke="#e4572e" stroke-width="4" stroke-dasharray="8 6" stroke-linecap="round"/></svg>`+pin(25.3,46,'Refugio López','1,605 m · trail 5.8 km','sel')+`<div class="sheet" style="padding-bottom:30px"><h3>Refugio López</h3><div class="sub">Mapped trail from Colonia Suiza</div><div class="grid"><div><small>Route</small><b>5.8 km</b></div><div><small>Climb</small><b>+850 m</b></div><div><small>Estimated time</small><b>3 h 10 m</b></div><div><small>Difficulty</small><b>Moderate</b></div></div><div class="warn">The dashed line is a mapped trail, not a guarantee it is open or safe. Check conditions before leaving.</div><div class="src">OpenStreetMap · OpenRouteService</div></div>`)},
  {t:'Wind at the destination',d:'Windguru forecast for the selected place, fetched through Ventus.',m:'M4',
   h:ph(cmp('N 352°','±4°')+pin(51,42,'Isla Victoria','Island · 6 km','sel')+`<div class="sheet"><h3>Isla Victoria</h3><div class="sub">Windguru · GFS 13 km · via VentusCore</div><div class="grid"><div><small>Wind now</small><b>18 kn W</b></div><div><small>Gusts</small><b>27 kn</b></div><div><small>Air</small><b>9 °C</b></div><div><small>Waves</small><b>0.6 m</b></div></div><div class="hours">${wind.map(([k,h])=>`<div style="background:${wc(k)}">${h}<em style="display:inline-block;transform:rotate(${80+k*2}deg)">↑</em><b>${k}</b></div>`).join('')}</div><div class="src">Forecast for the destination, not your position. Knots, local time.</div></div>`,{up:27})},
  {t:'Meet',d:'Friends who chose to share appear in the view, with how fresh their position is.',m:'M6',
@@ -199,6 +233,22 @@ const apis=[
  ['Map','M5 Terrain & offline','MapLibre Native iOS','MapLibre Native Android'],
  ['Calibrate heading','M5 Terrain & offline','Metal/simd DEM sampling','DEM sampling in Kotlin']
 ];
+
+const V=[['Cerro Tronador',254.6,3.73,35.9,3478,'peak'],['Cerro López',250.1,6.8,8.6,2076,'peak'],['Refugio López',247.1,4.15,7.6,1605,'hut'],['Cerro Capilla',277.5,4.43,13.5,2106,'peak']];
+const HEAD=260,fmt=n=>n.toLocaleString('en-US');
+const closed=`<figure><div class="ph" style="width:260px;height:560px"><div class="scr"><svg class="bg"><use href="#scene"/></svg>${cmp('W 260°','±4°')}${pin(70,34,'Cerro Tronador','3,478 m · 35.9 km')}${pin(26,42,'Cerro López','2,076 m · 8.6 km')}${pin(88,40,'Capilla','13.5 km')}${modes('Discover')}<div class="isl"></div><div class="sb"><span>16:42</span><span>82%</span></div><div class="home"></div></div></div><figcaption><b>Closed</b><span>The 5.4″ outer screen works like any iPhone: point and read.</span></figcaption></figure>`;
+const mapSvg=()=>{const cx=150,cy=290,k=6;const pts=V.map(([n,az,,d,,t])=>{const a=(az-HEAD)*Math.PI/180;return [n,cx+d*k*Math.sin(a),cy-d*k*Math.cos(a),t,d]});
+ return `<svg viewBox="0 0 300 320" preserveAspectRatio="xMidYMax slice"><path d="M${cx} ${cy} L${cx-150} 20 L${cx+150} 20Z" fill="#e4572e" opacity=".14"/>${[60,120,180,240].map(r=>`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#0002" stroke-dasharray="3 4"/>`).join('')}<g font-size="11" font-family="Inter,sans-serif" fill="#333" style="paint-order:stroke;stroke:#e9e5d8;stroke-width:4px">${[60,120,180].map(r=>`<text x="${cx-r*0.57-3}" y="${cy-r*0.82}" text-anchor="end">${r/k} km</text>`).join('')}${pts.map(([n,x,y,t,d])=>`<g>${t==='hut'?`<rect x="${x-4}" y="${y-4}" width="8" height="8" fill="#e4572e"/>`:`<path d="M${x-6} ${y+4} l6 -11 l6 11Z" fill="${n==='Cerro Tronador'?'#e4572e':'#5b4a3a'}"/>`}<text x="${x+9}" y="${y+(n.includes('Refugio')?15:3)}">${n.replace('Cerro ','')}</text></g>`).join('')}</g><circle cx="${cx}" cy="${cy}" r="7" fill="#1e88e5" stroke="#fff" stroke-width="3"/></svg>`};
+const open=`<figure><div class="fold open"><div class="scr"><div class="pane"><svg class="bg"><use href="#scene"/></svg>${cmp('W 260°','±4°')}${pin(70,34,'Cerro Tronador','3,478 m · 35.9 km','sel')}${pin(28,42,'Cerro López','2,076 m · 8.6 km')}</div><div class="pane mapp">${mapSvg()}<div class="dcard"><h3>Cerro Tronador</h3><div class="sub">Volcano on the Argentina–Chile border</div><div class="grid" style="margin:0"><div><small>Bearing</small><b>254.6° WSW</b></div><div><small>Distance</small><b>35.9 km</b></div><div><small>Elevation</small><b>3,478 m</b></div><div><small>Above horizon</small><b>3.7°</b></div></div></div></div><div class="sb" style="padding:0 22px"><span>16:42</span><span>82%</span></div></div><div class="crease"></div></div><figcaption><b>Open</b><span>Camera on one half, map and details on the other. Labels never cross the fold; the map is heading-up so the cone matches the view.</span></figcaption></figure>`;
+const pano=()=>{const W=580,H=270,hz=200,a0=225,a1=295,px=W/(a1-a0),X=az=>(az-a0)*px,Y=el=>hz-el*px;
+ let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
+ const ridge=(pk,base,spread)=>{let d=`M0 ${hz-base}`;for(let x=0;x<=W;x+=10){const near=pk.map(v=>Math.max(0,1-Math.abs(X(v[1])-x)/spread)*v[2]*px).reduce((m,n)=>Math.max(m,n),0);d+=` L${x} ${Math.min(hz-base-rnd()*8,hz-near-rnd()*3)}`}return d+` L${W} ${H} L0 ${H}Z`};
+ const far=V.filter(v=>v[5]==='peak'&&v[3]>12),near=V.filter(v=>v[5]==='peak'&&v[3]<=12);
+ const ticks=[];for(let a=230;a<=290;a+=10)ticks.push(`<line x1="${X(a)}" y1="${H-22}" x2="${X(a)}" y2="${H-14}" stroke="#fff"/><text x="${X(a)}" y="${H-3}" text-anchor="middle">${a}°</text>`);
+ return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><path d="${ridge(far,10,34)}" fill="#a9bccb"/><path d="${ridge(near,4,60)}" fill="#5f7889"/><rect y="${hz}" width="${W}" height="${H-hz}" fill="#2a6f86"/><line x1="${X(HEAD)}" y1="40" x2="${X(HEAD)}" y2="${hz}" stroke="#e4572e" stroke-dasharray="4 4"/><g font-size="12" font-family="Inter,sans-serif" fill="#fff">${ticks.join('')}</g><g font-size="12" font-family="Inter,sans-serif">${V.map(([n,az,el,d,e,t])=>{const x=X(az),y=Y(el)-4,ly=t==='hut'?y+40:y-30-(n==='Cerro López'?22:0);return `<line x1="${x}" y1="${ly+6}" x2="${x}" y2="${y}" stroke="#fff"/><circle cx="${x}" cy="${y}" r="3.5" fill="#fff" stroke="#e4572e" stroke-width="2"/><text x="${x}" y="${ly}" text-anchor="middle" fill="#111" style="paint-order:stroke;stroke:#fff;stroke-width:8px;stroke-linejoin:round"><tspan font-weight="700">${n}</tspan> ${d} km</text>`}).join('')}</g></svg>`};
+const dial=`<svg class="dial" viewBox="0 0 150 150"><circle cx="75" cy="75" r="70" fill="#143840" stroke="#2c4c52"/>${Array.from({length:36},(_,i)=>{const a=(i*10-HEAD)*Math.PI/180,r1=i%9?62:56;return `<line x1="${75+r1*Math.sin(a)}" y1="${75-r1*Math.cos(a)}" x2="${75+68*Math.sin(a)}" y2="${75-68*Math.cos(a)}" stroke="#9fb6b5"/>`}).join('')}${['N','E','S','W'].map((c,i)=>{const a=(i*90-HEAD)*Math.PI/180;return `<text x="${75+46*Math.sin(a)}" y="${79-46*Math.cos(a)}" text-anchor="middle" fill="${c==='N'?'#ffb59f':'#e9f1f0'}" font-size="13" font-family="Inter,sans-serif" font-weight="700">${c}</text>`}).join('')}<path d="M75 12 L81 30 L69 30Z" fill="#e4572e"/><text x="75" y="80" text-anchor="middle" fill="#fff" font-size="18" font-family="Inter,sans-serif" font-weight="700">260°</text><text x="75" y="98" text-anchor="middle" fill="#9fb6b5" font-size="11" font-family="Inter,sans-serif">±4° · W</text></svg>`;
+const tent=`<figure><div class="tent"><div class="fold lid"><div class="scr">${pano()}<div class="sb" style="padding:0 22px"><span>16:42</span><span>82%</span></div></div></div><div class="fold base"><div class="scr">${dial}<ul class="vis">${V.map(([n,az,,d],i)=>`<li class="${i===0?'on':''}"><b>${n}</b><span>${az}° · ${d} km</span></li>`).join('')}</ul></div></div></div><figcaption style="max-width:520px"><b>Half-open: field glass</b><span>Folded to an L and held at eye level, the upright half shows a 70° panorama with every label on one line; the lower half is the compass and the list of what's in view, sorted left to right.</span></figcaption></figure>`;
+document.getElementById('duo').innerHTML=closed+open+tent;
 const rail=document.getElementById('rail');
 rail.innerHTML=screens.map(s=>`<article class="card">${s.h}<h2>${s.t}</h2><p>${s.d}</p><span class="ms">${s.m}</span></article>`).join('');
 document.getElementById('map').innerHTML=apis.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');

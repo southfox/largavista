@@ -1,0 +1,731 @@
+{
+ "tolerance": {
+  "degrees": 1e-06,
+  "meters": 0.001,
+  "pixels": 0.001
+ },
+ "constants": {
+  "a": 6378137.0,
+  "f": 0.0033528106647474805,
+  "meanRadius": 6371008.8,
+  "refraction": 0.13
+ },
+ "observations": [
+  {
+   "observer": "campanario",
+   "target": "osm:node/3360233655",
+   "east": -34576.17525906953,
+   "north": -9542.120105652542,
+   "up": 2326.715750373566,
+   "azimuth": 254.5718873432388,
+   "elevation": 3.7114382472234704,
+   "apparentElevation": 3.732317242546342,
+   "horizontalDistance": 35868.704348729836,
+   "distance": 35944.08933106564
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:node/1766014577",
+   "east": -8051.826089909505,
+   "north": -2914.8970371639675,
+   "up": 1019.6592099232578,
+   "azimuth": 250.0988884190931,
+   "elevation": 6.790490049945254,
+   "apparentElevation": 6.7954257108764375,
+   "horizontalDistance": 8563.207817133405,
+   "distance": 8623.701816725576
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:node/311840802",
+   "east": 8436.132694028154,
+   "north": -7654.687295819981,
+   "up": 344.22696686246127,
+   "azimuth": 132.21963373318604,
+   "elevation": 1.73085489292959,
+   "apparentElevation": 1.7375076947750698,
+   "horizontalDistance": 11391.337604866188,
+   "distance": 11396.537396628586
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:node/2903626002",
+   "east": -13359.978290987707,
+   "north": 1767.2777852474885,
+   "up": 1041.1872139636612,
+   "azimuth": 277.5354215214587,
+   "elevation": 4.417910817454909,
+   "apparentElevation": 4.425741707961103,
+   "horizontalDistance": 13476.360439892222,
+   "distance": 13516.521798170323
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:node/339893813",
+   "east": -1208.5979518632005,
+   "north": -11533.412781753912,
+   "up": 1030.8366049690685,
+   "azimuth": 185.98224891419505,
+   "elevation": 5.079758982993849,
+   "apparentElevation": 5.086484635665443,
+   "horizontalDistance": 11596.564982940958,
+   "distance": 11642.291162383657
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:node/4395509086",
+   "east": -1594.5490407232778,
+   "north": -15723.483826413736,
+   "up": 1317.7814783254653,
+   "azimuth": 185.79067927292436,
+   "elevation": 4.766416233136216,
+   "apparentElevation": 4.775590757609136,
+   "horizontalDistance": 15804.130165332284,
+   "distance": 15858.974692816162
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:node/3354937714",
+   "east": -2310.8492411433767,
+   "north": -4713.5013669846485,
+   "up": 622.2367575750386,
+   "azimuth": 206.11694443604566,
+   "elevation": 6.759891307957575,
+   "apparentElevation": 6.76291740316444,
+   "horizontalDistance": 5249.487532308184,
+   "distance": 5286.23665137464
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:relation/6786256",
+   "east": -5391.884436111661,
+   "north": 14349.970601748517,
+   "up": -215.05462813149825,
+   "azimuth": 339.40669955326723,
+   "elevation": -0.8037379634683225,
+   "apparentElevation": -0.7947787120371587,
+   "horizontalDistance": 15329.516432145858,
+   "distance": 15331.024836471652
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:way/28191220",
+   "east": 6759.9398427767865,
+   "north": -3101.277588216364,
+   "up": -174.9322847498206,
+   "azimuth": 114.64437711566687,
+   "elevation": -1.347386574051554,
+   "apparentElevation": -1.3430413849599578,
+   "horizontalDistance": 7437.385922293811,
+   "distance": 7439.442899934237
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:node/1167278414",
+   "east": -826.8415770137321,
+   "north": -13608.215569164842,
+   "up": 704.7990512134229,
+   "azimuth": 183.4770438195809,
+   "elevation": 2.9593758236440246,
+   "apparentElevation": 2.9673239893302177,
+   "horizontalDistance": 13633.312068985253,
+   "distance": 13651.51785234632
+  },
+  {
+   "observer": "campanario",
+   "target": "osm:node/3929101704",
+   "east": -6996.269728259629,
+   "north": -2951.655432178388,
+   "up": 549.8849317992763,
+   "azimuth": 247.12561081307018,
+   "elevation": 4.141898666827022,
+   "apparentElevation": 4.146314283696778,
+   "horizontalDistance": 7593.422146889388,
+   "distance": 7613.306334247306
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:node/3360233655",
+   "east": -30016.265811822042,
+   "north": -11841.934702176497,
+   "up": 2626.897074709087,
+   "azimuth": 248.46991034643986,
+   "elevation": 4.654149565465614,
+   "apparentElevation": 4.672887257326876,
+   "horizontalDistance": 32267.749081343878,
+   "distance": 32374.499517640175
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:node/1766014577",
+   "east": -3488.735488003251,
+   "north": -5230.747036051567,
+   "up": 1303.2982649810576,
+   "azimuth": 213.70197769770004,
+   "elevation": 11.710752416778412,
+   "apparentElevation": 11.714276335275304,
+   "horizontalDistance": 6287.447006569164,
+   "distance": 6421.103972676207
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:node/311840802",
+   "east": 12995.781783326203,
+   "north": -9980.552825107834,
+   "up": 614.3566351370828,
+   "azimuth": 127.52368694999079,
+   "elevation": 2.147169003989292,
+   "apparentElevation": 2.1567340835003694,
+   "horizontalDistance": 16386.023887893036,
+   "distance": 16397.53679458406
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:node/2903626002",
+   "east": -8793.954253673792,
+   "north": -545.2771859214342,
+   "up": 1330.3249978896215,
+   "azimuth": 266.4518652850346,
+   "elevation": 8.586078170447648,
+   "apparentElevation": 8.591113756074686,
+   "horizontalDistance": 8810.843241438006,
+   "distance": 8910.70834587261
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:node/339893813",
+   "east": 3349.130664098935,
+   "north": -13853.524227826458,
+   "up": 1306.446311266679,
+   "azimuth": 166.40933677815002,
+   "elevation": 5.237305942710953,
+   "apparentElevation": 5.24556789261884,
+   "horizontalDistance": 14252.607120670324,
+   "distance": 14312.358704993552
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:node/4395509086",
+   "east": 2960.775525277073,
+   "north": -18043.458571429775,
+   "up": 1592.140982338019,
+   "azimuth": 170.6813041279506,
+   "elevation": 4.976462999538725,
+   "apparentElevation": 4.987070907154202,
+   "horizontalDistance": 18284.7638467108,
+   "distance": 18353.950578489163
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:node/3354937714",
+   "east": 2250.834824340928,
+   "north": -7032.7794982752275,
+   "up": 901.1180147221548,
+   "azimuth": 162.25277594651476,
+   "elevation": 6.957599646167826,
+   "apparentElevation": 6.961852757443718,
+   "horizontalDistance": 7384.188843591842,
+   "distance": 7438.96891741611
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:relation/6786256",
+   "east": -818.9260325555156,
+   "north": 12032.910618425354,
+   "up": 72.97135180614896,
+   "azimuth": 356.1066141896993,
+   "elevation": 0.3466534907930235,
+   "apparentElevation": 0.353703435453252,
+   "horizontalDistance": 12060.745325136866,
+   "distance": 12060.966073080348
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:way/28191220",
+   "east": 11322.054261151146,
+   "north": -5425.911646464316,
+   "up": 98.05373592170963,
+   "azimuth": 115.60531798653996,
+   "elevation": 0.44746523129311927,
+   "apparentElevation": 0.4548039376542063,
+   "horizontalDistance": 12555.0559492058,
+   "distance": 12555.43883832087
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:node/1167278414",
+   "east": 3729.3619163711555,
+   "north": -15928.445220988806,
+   "up": 979.3804313968521,
+   "azimuth": 166.8225770487901,
+   "elevation": 3.426051444201648,
+   "apparentElevation": 3.435580103934307,
+   "horizontalDistance": 16359.202531337543,
+   "distance": 16388.49271564422
+  },
+  {
+   "observer": "panuelo",
+   "target": "osm:node/3929101704",
+   "east": -2433.5381180672384,
+   "north": -5267.991168615457,
+   "up": 832.7563755810243,
+   "azimuth": 204.7944829258845,
+   "elevation": 8.166561834874326,
+   "apparentElevation": 8.169885501214075,
+   "horizontalDistance": 5802.91639821708,
+   "distance": 5862.364873135033
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:node/3360233655",
+   "east": -37677.16893878408,
+   "north": 386.9698580005544,
+   "up": 2288.325239744593,
+   "azimuth": 270.58844548908667,
+   "elevation": 3.4754106100422684,
+   "apparentElevation": 3.497354819567885,
+   "horizontalDistance": 37679.15610669481,
+   "distance": 37748.579275457894
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:node/1766014577",
+   "east": -11154.996755409331,
+   "north": 7023.395530883051,
+   "up": 983.7876930675734,
+   "azimuth": 302.19528907604143,
+   "elevation": 4.2681746370436064,
+   "apparentElevation": 4.275837457131626,
+   "horizontalDistance": 13181.882923028134,
+   "distance": 13218.542870583427
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:node/311840802",
+   "east": 5335.294002846277,
+   "north": 2289.551428259341,
+   "up": 323.760426897451,
+   "azimuth": 66.77422570720678,
+   "elevation": 3.1917887895801726,
+   "apparentElevation": 3.1951720902128233,
+   "horizontalDistance": 5805.808112524202,
+   "distance": 5814.828342563232
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:node/2903626002",
+   "east": -16465.141144469446,
+   "north": 11703.345896848037,
+   "up": 995.4260705574352,
+   "azimuth": 305.4050381003966,
+   "elevation": 2.821068282831613,
+   "apparentElevation": 2.8328480579507476,
+   "horizontalDistance": 20200.72221700428,
+   "distance": 20225.23303080871
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:node/339893813",
+   "east": -4308.125657299007,
+   "north": -1592.1882730787552,
+   "up": 1011.7484875127408,
+   "azimuth": 249.7167987688262,
+   "elevation": 12.422931197707909,
+   "apparentElevation": 12.425491755576656,
+   "horizontalDistance": 4592.9304562563875,
+   "distance": 4703.046372086057
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:node/4395509086",
+   "east": -4692.441650217873,
+   "north": -5781.969386841658,
+   "up": 1305.05105991356,
+   "azimuth": 219.06156118203833,
+   "elevation": 9.940547052318474,
+   "apparentElevation": 9.944770187717792,
+   "horizontalDistance": 7446.487670779663,
+   "distance": 7559.982599189964
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:node/3354937714",
+   "east": -5413.066323476343,
+   "north": 5226.608392994578,
+   "up": 591.9609266142711,
+   "azimuth": 313.99600699390817,
+   "elevation": 4.498234315263254,
+   "apparentElevation": 4.502605766211964,
+   "horizontalDistance": 7524.541335927065,
+   "distance": 7547.790408769516
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:relation/6786256",
+   "east": -8501.767162377333,
+   "north": 24287.440516184564,
+   "up": -276.6034862117722,
+   "azimuth": 340.7075096697636,
+   "elevation": -0.6158602110671498,
+   "apparentElevation": -0.6008197818161248,
+   "horizontalDistance": 25732.46610238671,
+   "distance": 25733.95269287378
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:way/28191220",
+   "east": 3657.4254403136733,
+   "north": 6841.433181742211,
+   "up": -203.32434578542188,
+   "azimuth": 28.12892910944479,
+   "elevation": -1.501341213382288,
+   "apparentElevation": -1.4968094872949411,
+   "horizontalDistance": 7757.70383758603,
+   "distance": 7760.367879249417
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:node/1167278414",
+   "east": -3925.3323036761153,
+   "north": -3667.3356244482566,
+   "up": 689.1376672174088,
+   "azimuth": 226.94614537044208,
+   "elevation": 7.3102638598814895,
+   "apparentElevation": 7.3133532000644115,
+   "horizontalDistance": 5371.9255650679415,
+   "distance": 5415.9482088558025
+  },
+  {
+   "observer": "catedral",
+   "target": "osm:node/3929101704",
+   "east": -10099.196799528254,
+   "north": 6986.351254913441,
+   "up": 514.5836229766651,
+   "azimuth": 304.674437090929,
+   "elevation": 2.3994945856269645,
+   "apparentElevation": 2.4066604471282393,
+   "horizontalDistance": 12280.182403068464,
+   "distance": 12290.959122772647
+  }
+ ],
+ "projections": [
+  {
+   "camera": "campanario-west",
+   "target": "osm:node/3360233655",
+   "inFront": true,
+   "onScreen": true,
+   "x": 476.1258015656966,
+   "y": 1250.9885962126261
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:node/1766014577",
+   "inFront": true,
+   "onScreen": true,
+   "x": 385.585930626459,
+   "y": 1187.7852211044947
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:node/311840802",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:node/2903626002",
+   "inFront": true,
+   "onScreen": true,
+   "x": 946.7426518487345,
+   "y": 1233.1176028895802
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:node/339893813",
+   "inFront": true,
+   "onScreen": false,
+   "x": -3362.3079994099908,
+   "y": 960.19316913229
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:node/4395509086",
+   "inFront": true,
+   "onScreen": false,
+   "x": -3416.112012518127,
+   "y": 978.3186727897122
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:node/3354937714",
+   "inFront": true,
+   "onScreen": false,
+   "x": -974.2170381410422,
+   "y": 1096.9653811717392
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:relation/6786256",
+   "inFront": true,
+   "onScreen": false,
+   "x": 6756.7653787117,
+   "y": 1413.3919820453639
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:way/28191220",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:node/1167278414",
+   "inFront": true,
+   "onScreen": false,
+   "x": -4157.047955986564,
+   "y": 1073.0550599656176
+  },
+  {
+   "camera": "campanario-west",
+   "target": "osm:node/3929101704",
+   "inFront": true,
+   "onScreen": true,
+   "x": 323.2438384281557,
+   "y": 1240.89064956287
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:node/3360233655",
+   "inFront": true,
+   "onScreen": true,
+   "x": 475.0961741658233,
+   "y": 1266.287045973021
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:node/1766014577",
+   "inFront": true,
+   "onScreen": true,
+   "x": 376.6412213217726,
+   "y": 1216.2994763658803
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:node/311840802",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:node/2903626002",
+   "inFront": true,
+   "onScreen": true,
+   "x": 938.6458520548431,
+   "y": 1183.0927655105654
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:node/339893813",
+   "inFront": true,
+   "onScreen": false,
+   "x": -3366.453154250513,
+   "y": 1512.5283549110134
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:node/4395509086",
+   "inFront": true,
+   "onScreen": false,
+   "x": -3417.210967851186,
+   "y": 1537.9655337611725
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:node/3354937714",
+   "inFront": true,
+   "onScreen": false,
+   "x": -982.5679171808126,
+   "y": 1315.6114847303281
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:relation/6786256",
+   "inFront": true,
+   "onScreen": false,
+   "x": 6717.215181500825,
+   "y": 553.0138472547748
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:way/28191220",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:node/1167278414",
+   "inFront": true,
+   "onScreen": false,
+   "x": -4137.751416873864,
+   "y": 1734.8983057946841
+  },
+  {
+   "camera": "campanario-west-rolled",
+   "target": "osm:node/3929101704",
+   "inFront": true,
+   "onScreen": true,
+   "x": 322.296685235615,
+   "y": 1277.5644287366256
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:node/3360233655",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:node/1766014577",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:node/311840802",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:node/2903626002",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:node/339893813",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:node/4395509086",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:node/3354937714",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:relation/6786256",
+   "inFront": true,
+   "onScreen": true,
+   "x": 783.7940073956767,
+   "y": 572.6025119456431
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:way/28191220",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:node/1167278414",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "panuelo-north-landscape",
+   "target": "osm:node/3929101704",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:node/3360233655",
+   "inFront": true,
+   "onScreen": false,
+   "x": 1406.642832579581,
+   "y": 1447.4304859232427
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:node/1766014577",
+   "inFront": true,
+   "onScreen": false,
+   "x": 3603.5111922033702,
+   "y": 1436.6120921053166
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:node/311840802",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:node/2903626002",
+   "inFront": true,
+   "onScreen": false,
+   "x": 4361.905676081965,
+   "y": 1536.481027622112
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:node/339893813",
+   "inFront": true,
+   "onScreen": true,
+   "x": 891.4499777436206,
+   "y": 1257.0482118013579
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:node/4395509086",
+   "inFront": true,
+   "onScreen": true,
+   "x": 340.50634447213906,
+   "y": 1272.8818015175532
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:node/3354937714",
+   "inFront": true,
+   "onScreen": false,
+   "x": 8867.072789597707,
+   "y": 1371.4821648548236
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:relation/6786256",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:way/28191220",
+   "inFront": false,
+   "onScreen": false
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:node/1167278414",
+   "inFront": true,
+   "onScreen": true,
+   "x": 476.3572195872314,
+   "y": 1332.770711761503
+  },
+  {
+   "camera": "catedral-south-up",
+   "target": "osm:node/3929101704",
+   "inFront": true,
+   "onScreen": false,
+   "x": 4203.454909415517,
+   "y": 1562.5418254186675
+  }
+ ]
+}
